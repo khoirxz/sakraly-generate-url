@@ -1,0 +1,6 @@
+{
+  "name": "Buku Undangan Digital",
+  "description": "Kelola daftar tamu undangan, buat tautan personalisasi otomatis, dan bagikan pesan undangan langsung ke WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
